@@ -25,10 +25,10 @@ jobs:
         run: bunx vite build
         env:
           GH_PAGES_BASE: /${{ github.event.repository.name }}/
-      - run: touch dist/client/.nojekyll
+      - run: touch .output/public/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: dist/client
+          path: .output/public
   deploy:
     needs: build
     runs-on: ubuntu-latest
