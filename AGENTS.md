@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Hosting
+- `/` is prerendered (vite.config.ts) and `.github/workflows/deploy-pages.yml` deploys `dist/client` to GitHub Pages with `GH_PAGES_BASE=/<repo>/`; why: the user hosts the static site on GitHub Pages at a repo sub-path.
+- Use `import.meta.env.BASE_URL` for root-relative asset URLs; why: plain `/x` breaks under the Pages sub-path.
