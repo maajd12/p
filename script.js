@@ -152,6 +152,25 @@
      Project case studies
   ------------------------------------------------------------------ */
   const projectData = {
+    flavorbooking: {
+      category: "SaaS · Dental",
+      title: "Flavor Booking",
+      summary:
+        "Flavor Booking is an all-in-one platform for dental practices. Patients, appointments, British (Palmer) tooth charts, billing and growth live in one place, so the whole team works from the same patient record.",
+      problem:
+        "Dental practices were stitching together a booking tool, paper charts, an invoicing app and a spreadsheet for growth. Patient history, appointment notes and tooth-level treatments were spread across systems, which made handoffs slow and details easy to lose.",
+      built: [
+        "A shared appointment calendar covering the front desk, clinicians and multiple locations.",
+        "Interactive British (Palmer) tooth charts with per-tooth notes, treatment history and charting that mirrors how UK practices actually work.",
+        "Billing and invoicing alongside patient management and growth tools, built on a Laravel API with a Next.js front end."
+      ],
+      impact: [
+        "One workspace for patients, appointments, charting, billing and practice growth.",
+        "A digital Palmer chart that replaces paper and keeps treatment history attached to the patient.",
+        "A clean, responsive interface that stays fast on the front desk and in the surgery."
+      ],
+      stack: ["Laravel", "Next.js", "Tailwind CSS"]
+    },
     ledgerly: {
       category: "SaaS · Fintech",
       title: "Ledgerly",
