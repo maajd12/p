@@ -172,23 +172,28 @@
       stack: ["Laravel", "Next.js", "Tailwind CSS"]
     },
     ledgerly: {
-      category: "SaaS · Fintech",
-      title: "Ledgerly",
+      category: "Plugin · Wordpress",
+      title: "Flavor Admin",
       summary:
-        "Ledgerly helps finance teams close their books without living in spreadsheets. I designed and built the product end to end — from the data model to the real-time dashboard.",
+        "A powerful WordPress plugin that transforms the default WooCommerce administration experience into a modern, intuitive and feature-rich workspace. Store owners can manage products, orders, customers, payments and store activities from one centralized dashboard, with a clean interface designed to improve productivity and simplify daily operations.",
       problem:
-        "The team was reconciling accounts across four tools and a dozen spreadsheets. Month-end close took nine days, and nobody fully trusted the numbers.",
+        "The default WooCommerce administration interface can feel cluttered and fragmented, requiring store owners to navigate multiple sections to manage everyday operations. Monitoring orders, updating products, managing customers and tracking store performance often involves unnecessary navigation and repetitive tasks.",
       built: [
-        "An event-driven ledger with idempotent imports from Stripe, QuickBooks and bank feeds.",
-        "A real-time dashboard with streaming updates, optimistic UI and clear empty states.",
-        "Role-based access, audit trails and one-click exportable close packages."
+        "A fully customized dashboard that provides a modern alternative to the default WooCommerce administration experience.",
+        "Centralized order management with detailed order views, status updates, billing information, notes and order actions.",
+        "Complete product management with creation, editing, categories, brands, pricing and media handling.",
+        "Customer management with customer profiles, roles and organized customer information.",
+        "Real-time order notifications with interactive alerts and quick access to new order details.",
+        "Dashboard analytics with sales statistics, performance charts and geographical insights.",
+        "A responsive interface built with Vanilla and Tailwind CSS, integrated with WordPress and WooCommerce through custom PHP and REST API endpoints."
       ],
       impact: [
-        "Month-end close reduced from 9 days to 2.",
-        "99.95% uptime across the first year of production.",
-        "Adopted by 40+ finance teams and their accountants."
+        "A unified workspace for managing essential WooCommerce store operations.",
+        "Faster access to orders, products and customer information without navigating multiple admin pages.",
+        "Improved store monitoring through visual analytics and real-time order notifications.",
+        "A cleaner, more intuitive administration experience tailored to modern eCommerce workflows."
       ],
-      stack: ["TypeScript", "Next.js", "Node.js", "PostgreSQL", "Prisma", "Redis", "AWS"]
+      stack: ["Vanilla", "PHP", "MySQL"]
     },
     atlas: {
       category: "E-commerce",
